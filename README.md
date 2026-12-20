@@ -8,4 +8,4 @@
 * **Research & Resources:** Organized notes, guides, and helpful links.
 
 ### Links & Profiles
-* **Website:** eileenbridgetcorrigan.com
+* **Website:** https:/eileenbridgetcorrigan.com
